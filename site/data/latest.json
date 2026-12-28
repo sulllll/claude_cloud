@@ -1,86 +1,86 @@
 {
-  "collected_at": "2026-12-28 09:54",
+  "collected_at": "2026-12-28 16:57",
   "geo": "KR",
   "items": [
     {
       "rank": 1,
-      "keyword": "장례",
-      "traffic": "2000+",
-      "news_title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
-      "news_url": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/",
-      "search_url": "https://www.google.com/search?q=%EC%9E%A5%EB%A1%80"
+      "keyword": "걸스데이",
+      "traffic": "500+",
+      "news_title": "걸스데이·'미스트롯' 출신…여성 밴드 한강시스터즈 데뷔",
+      "news_url": "https://www.yna.co.kr/view/AKR20261228083700005",
+      "search_url": "https://www.google.com/search?q=%EA%B1%B8%EC%8A%A4%EB%8D%B0%EC%9D%B4"
     },
     {
       "rank": 2,
-      "keyword": "관광객",
-      "traffic": "100+",
-      "news_title": "LF 헤지스 명동 매장, 올해 외국인 매출 80% 증가",
-      "news_url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318632",
-      "search_url": "https://www.google.com/search?q=%EA%B4%80%EA%B4%91%EA%B0%9D"
+      "keyword": "유재환",
+      "traffic": "500+",
+      "news_title": "'작곡비 사기·강제추행 벌금' 유재환, 또 박명수·유재석·윤도현 이름 팔았다…또 작곡 의뢰인 모집 논란 [Oh!쎈 이슈]",
+      "news_url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MRTGGMJQHE3GKNJTGQZGENTEGE/",
+      "search_url": "https://www.google.com/search?q=%EC%9C%A0%EC%9E%AC%ED%99%98"
     },
     {
       "rank": 3,
-      "keyword": "투자",
-      "traffic": "2000+",
-      "news_title": "벤처기업 작년 매출 251조원…고용 84만명으로 4대 그룹 웃돌아",
-      "news_url": "https://www.yna.co.kr/view/AKR20261224144700030",
-      "search_url": "https://www.google.com/search?q=%ED%88%AC%EC%9E%90"
+      "keyword": "elle",
+      "traffic": "200+",
+      "news_title": "Opérée à Bicêtre sans être interrogée sur son désir de grossesse, elle réclame près de 95 000 euros à l'AP-HP",
+      "news_url": "https://actu.fr/ile-de-france/le-kremlin-bicetre_94043/operee-a-bicetre-sans-etre-interrogee-sur-son-desir-de-grossesse-elle-reclame-pres-de-95-000-euros-a-l-ap-hp_65224240.html",
+      "search_url": "https://www.google.com/search?q=elle"
     },
     {
       "rank": 4,
-      "keyword": "삼성증권",
-      "traffic": "100+",
-      "news_title": "삼성증권, 홈페이지 28일부터 내년 1월 3일 운영 중단",
-      "news_url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308995",
-      "search_url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C"
+      "keyword": "이소정",
+      "traffic": "500+",
+      "news_title": "‘지상파 최초 女메인뉴스 앵커’ 이소정, KBS ‘뉴스9’ 복귀",
+      "news_url": "https://www.munhwa.com/article/11641632",
+      "search_url": "https://www.google.com/search?q=%EC%9D%B4%EC%86%8C%EC%A0%95"
     },
     {
       "rank": 5,
-      "keyword": "갑질",
-      "traffic": "200+",
-      "news_title": "\"회사 허락 없이 집 나가지 마\"…괴롭힘 신고에 돌아온 공문",
-      "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910200",
-      "search_url": "https://www.google.com/search?q=%EA%B0%91%EC%A7%88"
+      "keyword": "전쟁",
+      "traffic": "1000+",
+      "news_title": "[속보]트럼프 “쿠바 공습, 완전히 성공적”",
+      "news_url": "https://www.khan.co.kr/article/202612281615001",
+      "search_url": "https://www.google.com/search?q=%EC%A0%84%EC%9F%81"
     },
     {
       "rank": 6,
-      "keyword": "유학생",
-      "traffic": "500+",
-      "news_title": "베트남 유학생 7명 가르쳤는데…속 타는 지방대의 현실",
-      "news_url": "https://www.hankyung.com/article/2026122741691",
-      "search_url": "https://www.google.com/search?q=%EC%9C%A0%ED%95%99%EC%83%9D"
+      "keyword": "경기도교육감",
+      "traffic": "100+",
+      "news_title": "교사는 가르치고, 학생은 성장, 행정은 변화… 경기교육 새판 짜기",
+      "news_url": "https://gg.newdaily.co.kr/site/data/html/2026/12/27/2026122750082.html",
+      "search_url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EA%B0%90"
     },
     {
       "rank": 7,
-      "keyword": "대구날씨",
-      "traffic": "200+",
-      "news_title": "대구·경북 출근길 눈…곳곳 '거북이 운행'에 시민들 불편",
-      "news_url": "https://www.yna.co.kr/view/AKR20261228026100053",
-      "search_url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EB%82%A0%EC%94%A8"
+      "keyword": "안랩 주가",
+      "traffic": "100+",
+      "news_title": "안랩 490% 뛸 때 못 샀다면…전문가 “다음 텐배거 이 종목”",
+      "news_url": "https://www.joongang.co.kr/article/25491078",
+      "search_url": "https://www.google.com/search?q=%EC%95%88%EB%9E%A9%20%EC%A3%BC%EA%B0%80"
     },
     {
       "rank": 8,
-      "keyword": "권상우",
+      "keyword": "권영선",
       "traffic": "1000+",
-      "news_title": "권상우, 430억 성수동 건물 유기견 위해 무료로 내줬다",
-      "news_url": "https://www.donga.com/news/Culture/article/all/20261228/135273553/1",
-      "search_url": "https://www.google.com/search?q=%EA%B6%8C%EC%83%81%EC%9A%B0"
+      "news_title": "'제주서 활동' 일렉트릭무드 재즈 피아니스트 권영선 별세",
+      "news_url": "https://www.yna.co.kr/view/AKR20261228108600005",
+      "search_url": "https://www.google.com/search?q=%EA%B6%8C%EC%98%81%EC%84%A0"
     },
     {
       "rank": 9,
-      "keyword": "주민등록증",
-      "traffic": "100+",
-      "news_title": "유효기간 없는 '평생 신분증'…도용·위조 막을 근본 해법은 [주민등록증도 유효기간 생기나]",
-      "news_url": "https://www.fnnews.com/news/202612270200071488",
-      "search_url": "https://www.google.com/search?q=%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EC%A6%9D"
+      "keyword": "아폴로 8 호",
+      "traffic": "1000+",
+      "news_title": "아폴로 8호에 찍힌 中 핵실험…AI가 58년 만에 찾아냈다",
+      "news_url": "https://www.chosun.com/economy/science/2026/12/28/42KETXAVPJH6BNAAHKPPEMVUNU/",
+      "search_url": "https://www.google.com/search?q=%EC%95%84%ED%8F%B4%EB%A1%9C%208%20%ED%98%B8"
     },
     {
       "rank": 10,
-      "keyword": "도로시 갓 데스",
-      "traffic": "100+",
-      "news_title": "승리의 여신: 니케, 2027년 신년 업데이트 내용 발표",
-      "news_url": "https://www.thisisgame.com/articles/434782",
-      "search_url": "https://www.google.com/search?q=%EB%8F%84%EB%A1%9C%EC%8B%9C%20%EA%B0%93%20%EB%8D%B0%EC%8A%A4"
+      "keyword": "타티아나 타라소바",
+      "traffic": "500+",
+      "news_title": "‘김연아 라이벌’ 아사다 마오의 스승···‘러시아 피겨 명장’ 타라소바 별세",
+      "news_url": "https://www.khan.co.kr/article/202612281400001",
+      "search_url": "https://www.google.com/search?q=%ED%83%80%ED%8B%B0%EC%95%84%EB%82%98%20%ED%83%80%EB%9D%BC%EC%86%8C%EB%B0%94"
     }
   ]
 }
