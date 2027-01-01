@@ -1,86 +1,86 @@
 {
-  "collected_at": "2027-01-01 03:35",
+  "collected_at": "2027-01-01 09:16",
   "geo": "KR",
   "items": [
     {
       "rank": 1,
-      "keyword": "new year's day",
-      "traffic": "1000+",
-      "news_title": "Retailers and Banks Adjust Hours for New Year's Eve 2026",
-      "news_url": "https://cwibc.co.id/en/new-years-eve-store-hours-2026",
-      "search_url": "https://www.google.com/search?q=new%20year%27s%20day"
+      "keyword": "버스",
+      "traffic": "500+",
+      "news_title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
+      "news_url": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200",
+      "search_url": "https://www.google.com/search?q=%EB%B2%84%EC%8A%A4"
     },
     {
       "rank": 2,
-      "keyword": "새해 첫날",
-      "traffic": "200000+",
-      "news_title": "새해 연휴 꽁꽁… 서울 오늘 체감 영하 23도",
-      "news_url": "https://www.donga.com/news/Society/article/all/20261231/135300750/2",
-      "search_url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0"
+      "keyword": "딘딘",
+      "traffic": "100+",
+      "news_title": "딘딘, 누나 한마디에…위기가정 위해 3000만원 기부",
+      "news_url": "https://www.mk.co.kr/news/hot-issues/12247002",
+      "search_url": "https://www.google.com/search?q=%EB%94%98%EB%94%98"
     },
     {
       "rank": 3,
-      "keyword": "주가",
-      "traffic": "2000+",
-      "news_title": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
-      "news_url": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/",
-      "search_url": "https://www.google.com/search?q=%EC%A3%BC%EA%B0%80"
+      "keyword": "화재",
+      "traffic": "100+",
+      "news_title": "세밑 홍성 냉동창고 화재…4억원대 재산피해",
+      "news_url": "https://www.yna.co.kr/view/AKR20270101014100063",
+      "search_url": "https://www.google.com/search?q=%ED%99%94%EC%9E%AC"
     },
     {
       "rank": 4,
-      "keyword": "멜론",
-      "traffic": "200+",
-      "news_title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
-      "news_url": "https://www.mk.co.kr/news/hot-issues/12246671",
-      "search_url": "https://www.google.com/search?q=%EB%A9%9C%EB%A1%A0"
+      "keyword": "장나라",
+      "traffic": "2000+",
+      "news_title": "‘굿파트너2’ 장나라, 최우수상…“희생 감수한 지승현에 감사” [2026 SBS 연기대상]",
+      "news_url": "https://www.mk.co.kr/news/broadcasting-service/12247551",
+      "search_url": "https://www.google.com/search?q=%EC%9E%A5%EB%82%98%EB%9D%BC"
     },
     {
       "rank": 5,
-      "keyword": "이상미",
-      "traffic": "1000+",
-      "news_title": "",
-      "news_url": "",
-      "search_url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%B8"
+      "keyword": "강성형",
+      "traffic": "200+",
+      "news_title": "‘서브 1위·통산 5868득점’ 황연주 은퇴식…도로공사, 현대건설 꺾고 5연승",
+      "news_url": "https://www.jemin.com/news/articleView.html?idxno=856601",
+      "search_url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%ED%98%95"
     },
     {
       "rank": 6,
-      "keyword": "이찬원",
+      "keyword": "새해 첫날 인사",
       "traffic": "200+",
-      "news_title": "마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"",
-      "news_url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
-      "search_url": "https://www.google.com/search?q=%EC%9D%B4%EC%B0%AC%EC%9B%90"
+      "news_title": "[영상구성] 정미년 새해가 밝았습니다…새해 인사",
+      "news_url": "https://www.yna.co.kr/view/MYH20270101003900038",
+      "search_url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%EC%9D%B8%EC%82%AC"
     },
     {
       "rank": 7,
-      "keyword": "디스패치",
-      "traffic": "1000+",
-      "news_title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
-      "news_url": "https://www.mk.co.kr/news/entertain/12246832",
-      "search_url": "https://www.google.com/search?q=%EB%94%94%EC%8A%A4%ED%8C%A8%EC%B9%98"
+      "keyword": "공연",
+      "traffic": "2000+",
+      "news_title": "“비 미얀마 공연 취소하라”…논란 속 새해맞이 공연 진행",
+      "news_url": "https://news.kbs.co.kr/news/view.do?ncd=8753449",
+      "search_url": "https://www.google.com/search?q=%EA%B3%B5%EC%97%B0"
     },
     {
       "rank": 8,
-      "keyword": "오늘",
-      "traffic": "500+",
-      "news_title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
-      "news_url": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
-      "search_url": "https://www.google.com/search?q=%EC%98%A4%EB%8A%98"
+      "keyword": "오산시",
+      "traffic": "100+",
+      "news_title": "오산시, 세외수입 담당자 27명 실무교육…부과·징수 역량 강화",
+      "news_url": "https://www.newstown.co.kr/news/articleView.html?idxno=727368",
+      "search_url": "https://www.google.com/search?q=%EC%98%A4%EC%82%B0%EC%8B%9C"
     },
     {
       "rank": 9,
-      "keyword": "이도현",
-      "traffic": "100+",
-      "news_title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
-      "news_url": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
-      "search_url": "https://www.google.com/search?q=%EC%9D%B4%EB%8F%84%ED%98%84"
+      "keyword": "s&p 500",
+      "traffic": "200+",
+      "news_title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+      "news_url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9499905/your-sp-500-index-fund-doesnt-own-spacex-or-anthropic-heres-my-estimate-of-the-cost-so-far-on-every-10000/",
+      "search_url": "https://www.google.com/search?q=s%26p%20500"
     },
     {
       "rank": 10,
-      "keyword": "황정음",
-      "traffic": "2000+",
-      "news_title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
-      "news_url": "https://www.sedaily.com/article/20133108",
-      "search_url": "https://www.google.com/search?q=%ED%99%A9%EC%A0%95%EC%9D%8C"
+      "keyword": "유현조",
+      "traffic": "500+",
+      "news_title": "\"일단 부딪혀볼래요\" 닥공여왕의 LPGA 출사표",
+      "news_url": "https://www.edaily.co.kr/News/Read?newsId=01118486648593456&mediaCodeNo=257",
+      "search_url": "https://www.google.com/search?q=%EC%9C%A0%ED%98%84%EC%A1%B0"
     }
   ]
 }
