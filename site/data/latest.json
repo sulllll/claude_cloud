@@ -1,86 +1,86 @@
 {
-  "collected_at": "2027-01-02 12:17",
+  "collected_at": "2027-01-02 20:17",
   "geo": "KR",
   "items": [
     {
       "rank": 1,
-      "keyword": "자산",
-      "traffic": "2000+",
-      "news_title": "[신년사] 신학기 수협은행장 “비은행 사업 확대…종합금융그룹 기틀 마련”",
-      "news_url": "https://www.etnews.com/20261231000154",
-      "search_url": "https://www.google.com/search?q=%EC%9E%90%EC%82%B0"
+      "keyword": "별이 빛나는 밤",
+      "traffic": "500+",
+      "news_title": "반 고흐 ‘별이 빛나는 밤’에 페인트 테러… 전시 중단",
+      "news_url": "https://www.chosun.com/culture-life/culture_general/2027/01/02/HVAIXMOO5VGG3JLX5ILPC3B6LA/",
+      "search_url": "https://www.google.com/search?q=%EB%B3%84%EC%9D%B4%20%EB%B9%9B%EB%82%98%EB%8A%94%20%EB%B0%A4"
     },
     {
       "rank": 2,
-      "keyword": "이수정",
-      "traffic": "100+",
-      "news_title": "'이재명 아들 군면제' 허위글 올린 이수정 경기대 교수 해임",
-      "news_url": "https://www.yna.co.kr/view/AKR20261230068800061",
-      "search_url": "https://www.google.com/search?q=%EC%9D%B4%EC%88%98%EC%A0%95"
+      "keyword": "보험",
+      "traffic": "500+",
+      "news_title": "새해 18세 청년 첫 국민연금 보험료 지원…군 복무기간 가입 인정",
+      "news_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979113",
+      "search_url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
     },
     {
       "rank": 3,
-      "keyword": "광명시",
+      "keyword": "부산광역시",
       "traffic": "200+",
-      "news_title": "롯데 옮기면 프로야구 5개 팀이 돔 안방",
-      "news_url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.22002010432",
-      "search_url": "https://www.google.com/search?q=%EA%B4%91%EB%AA%85%EC%8B%9C"
+      "news_title": "",
+      "news_url": "",
+      "search_url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C"
     },
     {
       "rank": 4,
-      "keyword": "신지애",
-      "traffic": "100+",
-      "news_title": "신지애 대기록에 자극받은 일본 골프 스타…\"나도 할 수 있지 않을까\" 영구 시드 획득 의지",
-      "news_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028109",
-      "search_url": "https://www.google.com/search?q=%EC%8B%A0%EC%A7%80%EC%95%A0"
+      "keyword": "한동훈",
+      "traffic": "1000+",
+      "news_title": "장동혁 “당 살만하니 나가라 하는것, 韓 복당해도 재징계”",
+      "news_url": "https://www.donga.com/news/Politics/article/all/20270101/135304503/2",
+      "search_url": "https://www.google.com/search?q=%ED%95%9C%EB%8F%99%ED%9B%88"
     },
     {
       "rank": 5,
-      "keyword": "부사관",
-      "traffic": "200+",
-      "news_title": "하사 1호봉 월평균 보수 300만 원 넘긴다…동원훈련비도 13만 원",
-      "news_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979125&pWise=sub&pWiseSub=R6",
-      "search_url": "https://www.google.com/search?q=%EB%B6%80%EC%82%AC%EA%B4%80"
+      "keyword": "채종협",
+      "traffic": "100+",
+      "news_title": "",
+      "news_url": "",
+      "search_url": "https://www.google.com/search?q=%EC%B1%84%EC%A2%85%ED%98%91"
     },
     {
       "rank": 6,
-      "keyword": "추경호",
+      "keyword": "무역수지",
       "traffic": "500+",
-      "news_title": "[동정] 추경호 대구광역시장",
-      "news_url": "https://www.gukjenews.com/news/articleView.html?idxno=3798920",
-      "search_url": "https://www.google.com/search?q=%EC%B6%94%EA%B2%BD%ED%98%B8"
+      "news_title": "물건 팔아 돈 벌던 일본이 달라졌다…310조 흑자 전망 나온 이유",
+      "news_url": "https://www.hankyung.com/article/2027010257937",
+      "search_url": "https://www.google.com/search?q=%EB%AC%B4%EC%97%AD%EC%88%98%EC%A7%80"
     },
     {
       "rank": 7,
-      "keyword": "송미령",
-      "traffic": "200+",
-      "news_title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
-      "news_url": "https://www.yna.co.kr/view/AKR20261231082300030",
-      "search_url": "https://www.google.com/search?q=%EC%86%A1%EB%AF%B8%EB%A0%B9"
+      "keyword": "ตรวจหวย",
+      "traffic": "2000+",
+      "news_title": "สถิติหวยงวดปีใหม่ 2 มกราคม และ 30 ธันวาคม ย้อนหลัง 20 ปี ก่อนหวยออก 2/1/70",
+      "news_url": "https://www.sanook.com/news/9916686/",
+      "search_url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
     },
     {
       "rank": 8,
-      "keyword": "강원도민일보",
-      "traffic": "500+",
-      "news_title": "영하 14도에도 36만명 몰려…2027년 ‘정미년’ 첫날 풍경",
-      "news_url": "https://news.jtbc.co.kr/article/NB12335886",
-      "search_url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%EB%8F%84%EB%AF%BC%EC%9D%BC%EB%B3%B4"
+      "keyword": "정동원",
+      "traffic": "5000+",
+      "news_title": "군 복무 중인 정동원, 새해 팬들에게 인사…\"제 자리에서 건강하게 잘 지낼게요\"",
+      "news_url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102597",
+      "search_url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
     },
     {
       "rank": 9,
-      "keyword": "익산시",
-      "traffic": "100+",
-      "news_title": "익산서 둔기에 맞은 여성 2명 사상…유력 용의자 사망",
-      "news_url": "https://www.yna.co.kr/view/AKR20270101008900055",
-      "search_url": "https://www.google.com/search?q=%EC%9D%B5%EC%82%B0%EC%8B%9C"
+      "keyword": "영종도",
+      "traffic": "1000+",
+      "news_title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
+      "news_url": "https://www.yna.co.kr/view/AKR20270102011800065",
+      "search_url": "https://www.google.com/search?q=%EC%98%81%EC%A2%85%EB%8F%84"
     },
     {
       "rank": 10,
-      "keyword": "박보영",
-      "traffic": "10000+",
-      "news_title": "박보영♥공명 열애설..2027년 첫 커플 \"크리스마스 이브도 함께\"",
-      "news_url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/MVSGGOLCGEYGCOJVMIZTEZLFGM/",
-      "search_url": "https://www.google.com/search?q=%EB%B0%95%EB%B3%B4%EC%98%81"
+      "keyword": "ces",
+      "traffic": "2000+",
+      "news_title": "What to expect at CES 2027",
+      "news_url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "search_url": "https://www.google.com/search?q=ces"
     }
   ]
 }
